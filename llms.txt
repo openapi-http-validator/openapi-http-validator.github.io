@@ -1,0 +1,22 @@
+# openapi-http-validator
+
+> Validate HTTP requests and responses against OpenAPI 3.0 and 3.1 in Express, Hono and Fetch applications.
+
+## Getting started
+
+- [Get started with OpenAPI validation](https://openapi-http-validator.github.io/guide/index.md): Use Node.js and a small OpenAPI document to check two requests and understand a validation error.
+- [Express OpenAPI validation middleware](https://openapi-http-validator.github.io/guide/express.md): Validate Express 4 and 5 requests and responses against an OpenAPI document, and migrate from express-openapi-validator.
+- [OpenAPI validation for Fetch handlers](https://openapi-http-validator.github.io/guide/fetch.md): Wrap a Fetch Request and Response handler to validate requests and responses against your OpenAPI 3.0 or 3.1 document.
+- [Hono OpenAPI validation middleware](https://openapi-http-validator.github.io/guide/hono.md): Add OpenAPI request and response validation to a Hono app, and read typed path, query, header and body values from the context.
+
+## Guides
+
+- [OpenAPI security and authentication](https://openapi-http-validator.github.io/guide/authentication.md): Declare OpenAPI security schemes and register handlers that verify bearer tokens, API keys and scopes before a request is accepted.
+- [Migrate from Express Openapi Validator](https://openapi-http-validator.github.io/guide/migrate-from-eov.md): Replace express-openapi-validator in Express 4 or 5. Update your options, handlers and tests.
+
+## API reference
+
+- [Validation options](https://openapi-http-validator.github.io/reference/options.md): Every openapi-http-validator option and its default: request and response checks, security, routing, formats, external references and body limits.
+- [Core API: createValidator](https://openapi-http-validator.github.io/reference/core.md): Use createValidator, validateRequest, validateResponse and match to validate HTTP messages against OpenAPI without a framework.
+- [OpenAPI request and response rules](https://openapi-http-validator.github.io/reference/validation.md): How parameters, request bodies, responses, media types and schemas are checked against your OpenAPI document, including type conversion.
+- [Validation errors and issue codes](https://openapi-http-validator.github.io/reference/errors.md): The ValidationError shape, every issue code and its meaning, and the DocumentError raised when an OpenAPI document is invalid.
